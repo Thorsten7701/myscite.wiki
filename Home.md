@@ -1,4 +1,4 @@
-# Welcome to the myScite, here on gitHub.  
+# Welcome to myScite, here on gitHub.  
 
 To be short and precise -> have a look at some Screenshots :)  
 ..myScite with theme BlueBlack while playing with opacity:

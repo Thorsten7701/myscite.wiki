@@ -2,7 +2,7 @@
 
 To be short and precise -> have a look at some Screenshots :)  
 ..myScite with theme BlueBlack while playing with opacity...
-..while listening to that[Song](https://open.spotify.com/track/5XrVyFnRdf79LYB3VfM4KD)
+..while listening to that blue[Song](https://open.spotify.com/track/5XrVyFnRdf79LYB3VfM4KD)
 
      createWindowEx | WS_EX_LAYERED);
      SetLayeredWindowAttributes(hWnd, 0, (255 * 90) / 100, LWA_ALPHA);

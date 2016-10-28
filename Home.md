@@ -9,8 +9,7 @@ To be short and precise -> have a look at some Screenshots :)
 
 ![myScite.121.transparency](https://raw.githubusercontent.com/arjunae/myScite/master/SciTE_screenshots/myScite.121_transparency.png)
 
-preview:
-https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.122.htmlStyles.jpg
+preview:![preview](https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.122.htmlStyles.jpg)
 
 myScite with theme Coffee. haha.. did you know about....:
 [transparentWood](http://www.trendsderzukunft.de/wissenschaftler-entwickeln-transparente-fenster-aus-holz/2016/08/22/)

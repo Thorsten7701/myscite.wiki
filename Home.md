@@ -7,7 +7,7 @@ To be short and precise -> have a look at some Screenshots :)
      createWindowEx | WS_EX_LAYERED);
      SetLayeredWindowAttributes(hWnd, 0, (255 * 95) / 100, LWA_ALPHA);
 
-![myScite.121.transparency](https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.160.Augustine.lua.jpg)
+![myScite.121.transparency](https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.190.ctags.lighttheme.PNG)
 
 myScite with theme Coffee.
 oh- did you know about....:

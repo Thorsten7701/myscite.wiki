@@ -1,7 +1,7 @@
 # Welcome to myScite, here on gitHub.  
 
 To be short and precise -> have a look at some Screenshots :)  
-..myScite with theme BlueBlack while playing with opacity...
+..myScite with theme grey while playing with opacity...
 ..while listening to that 90*[Song](https://play.spotify.com/track/6scpmFy0r0L1eExNN9Lrcx)
 
      createWindowEx | WS_EX_LAYERED);

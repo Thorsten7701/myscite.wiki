@@ -7,9 +7,9 @@ To be short and precise -> have a look at some Screenshots :)
      createWindowEx | WS_EX_LAYERED);
      SetLayeredWindowAttributes(hWnd, 0, (255 * 95) / 100, LWA_ALPHA);
 
-![myScite.121.transparency](https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.190.ctags.lighttheme.PNG)
+![myScite.190.transparency](https://raw.githubusercontent.com/arjunae/myScite/devel/SciTE_screenshots/myScite.190.ctags.lighttheme.PNG)
 
-myScite with theme Coffee.
+myScite with theme grey.
 oh- did you know about....:
 [transparentWood](http://www.trendsderzukunft.de/wissenschaftler-entwickeln-transparente-fenster-aus-holz/2016/08/22/)
 
